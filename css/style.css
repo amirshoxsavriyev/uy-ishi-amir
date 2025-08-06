@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+header {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background-color: wheat;
+}
+
+.container{
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menyus{
+    display: flex;
+    gap: 32px;
+}
+
+.shampun{
+    justify-content: space-between;
+    width: 7000px;
+    padding: 30px;
+    width: 200px;
+}
+
+.rangli{
+    justify-content: space-between;
+    background-color: #A9AE8D;
+    
+}
+
+.ortadabol{
+    padding-top:50px;
+    margin-left:500px;
+}
+
+.teppaga{
+    padding-top: 50px;
+    margin-left: 370px;
+}
+
+.bunisixam{
+    padding-top: 150px;
+    margin-left: 450px;
+}
